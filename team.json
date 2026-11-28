@@ -1,0 +1,56 @@
+[
+  {
+    "species": "slaking",
+    "moves": [
+      "earthquake",
+      "ice-punch",
+      "thunder-punch",
+      "shadow-claw"
+    ]
+  },
+  {
+    "species": "hariyama",
+    "moves": [
+      "earthquake",
+      "ice-punch",
+      "thunder-punch",
+      "vacuum-wave"
+    ]
+  },
+  {
+    "species": "ludicolo",
+    "moves": [
+      "surf",
+      "ice-beam",
+      "giga-drain",
+      "drain-punch"
+    ]
+  },
+  {
+    "species": "gliscor",
+    "moves": [
+      "earthquake",
+      "x-scissor",
+      "ice-fang",
+      "aerial-ace"
+    ]
+  },
+  {
+    "species": "feebas",
+    "moves": [
+      "blizzard",
+      "surf",
+      "secret-power",
+      "dragon-breath"
+    ]
+  },
+  {
+    "species": "pichu",
+    "moves": [
+      "thunder",
+      "iron-tail",
+      "signal-beam",
+      "headbutt"
+    ]
+  }
+]
